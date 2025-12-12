@@ -1,0 +1,12 @@
+# depslib dependency file v1.0
+1765551937 source:d:\std\perimatriktubesstd\main.cpp
+	<iostream>
+	"PerimatrikTree.h"
+
+1765551830 d:\std\perimatriktubesstd\perimatriktree.h
+	<string>
+	<iostream>
+
+1765551962 source:d:\std\perimatriktubesstd\perimatriktree.cpp
+	"PerimatrikTree.h"
+
